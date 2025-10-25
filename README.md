@@ -57,7 +57,8 @@ It demonstrates strong foundational knowledge in:
 
 📧 **Email:** chegeeunice13@gmail.com  
 🔗 **LinkedIn:** [www.linkedin.com/in/eunice-chege-001080277](https://www.linkedin.com/in/eunice-chege-001080277)  
-🐙 **GitHub:** [https://github.com/Eunice-Chege](https://github.com/Eunice-Chege)
+🐙 **GitHub:** [Eunice-Chege](https://github.com/Eunice-Chege)
+
 
 ---
 ✨ *“Every great developer started with small, consistent projects.”*
